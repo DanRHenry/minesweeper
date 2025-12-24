@@ -1,0 +1,16 @@
+#grid{
+    width: fit-content;
+    display: grid;
+}
+
+.boxes{
+    height: 1em;
+    width: 1em;
+    border: 1px solid black;
+    text-align: center;
+    background-color: gray;
+}
+
+.boxes:hover{
+    /* background-color: blue!important; */
+}
